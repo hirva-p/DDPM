@@ -1,4 +1,4 @@
-# DDPM from scratch
+# DDPM
 
 A from-scratch implementation of Denoising Diffusion Probabilistic Models
 (Ho et al., 2020), trained on the Kaggle Chest X-Ray Pneumonia dataset at
